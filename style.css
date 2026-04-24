@@ -1,0 +1,374 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+:root {
+    --couleur-principale: #6b3a2a;
+    --couleur-fond: #fdf6f0;
+    --couleur-texte: #2c1a0e;
+    --couleur-accent: #a0522d;
+    --couleur-sombre: #3b1f0f;
+    --police-titre: 'Playfair Display', serif;
+    --police-texte: 'Lato', sans-serif;
+    --couleur-card: #f0c593;
+}
+
+body {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    font-family: var(--police-texte);
+    font-size: 16px;
+    line-height: 1.6;
+    padding-top: 80px;
+}
+
+h1, h2, h3 {
+    font-family: var(--police-titre);
+    color: var(--couleur-principale);
+    line-height: 1.2;
+}
+
+h1 { font-size: 3rem;}
+h2 { font-size: 2rem;}
+h3 { font-size: 1.3rem;}
+
+header {
+    background-color: var(--couleur-sombre);
+    background-size: 200px 250px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    transition: padding 0.3s ease;
+}
+
+header h1 {
+    color: var(--couleur-fond);
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+section {
+    padding: 60px 40px;
+}
+
+#about {
+    padding: 40px;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-fond);
+}
+
+#about h2 {
+    color: var(--couleur-principale);
+}
+
+#hero {
+    background: var(--couleur-sombre);
+    color: var(--couleur-fond);
+    padding: 100px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+#hero h1, #hero h2 {
+    color: var(--couleur-fond);
+    font-size: 90px;
+}
+
+#hero h1 {
+    animation: fadeInUp 1s ease forwards;
+}
+
+#hero h2 {
+    font-size: 2rem;
+    font-weight: 300;
+    font-family: var(--police-texte);
+    margin-top: 16px;
+    letter-spacing: 1px;
+    animation: fadeInUp 1s ease forwards;
+}
+
+#menu {
+    padding: 0 40px 60px 40px;
+}
+
+.menu-deux-colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 24px;
+    margin-left: 160px;
+}
+
+.colonne-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.colonne-titre {
+    font-size: 1.5rem;
+    color: var(--couleur-principale);
+    font-family: var(--police-titre);
+    border-bottom: 2px solid var(--couleur-accent);
+    padding-bottom: 8px;
+}
+
+.card {
+    border: 3px solid var(--couleur-principale);
+    background-color: var(--couleur-card);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    height: 150px;
+    width: 620px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.card-img {
+    width: 120px;
+    height: 120px;
+    border: #6b3a2a 3px solid;
+    border-radius: 12px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+    flex-shrink: 0;
+}
+
+.card-contenu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 12px;
+}
+
+.card-contenu h3 {
+    font-size: 1rem;
+    color: var(--couleur-principale);
+    margin-bottom: 6px;
+}
+
+.card-contenu p {
+    font-size: 0.8rem;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    flex: 1;
+}
+
+.prix {
+    margin-top: auto;
+    color: var(--couleur-accent);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+footer {
+    background-color: var(--couleur-sombre);
+    color: var(--couleur-fond);
+    padding: 30px 40px;
+    font-size: 0.9rem;
+}
+
+.ligne-separe {
+  border: 0;
+  height: 4px;
+  background: var(--couleur-accent);
+}
+
+#contact {
+    background-color: var(--couleur-sombre);
+    background: var(--couleur-sombre);
+    color: var(--couleur-fond);
+    padding: 30px 40px;
+    font-size: 0.9rem;
+}
+
+#contact h2 {
+    color: var(--couleur-principale);
+    margin-bottom: 12px;
+    margin-left: 0px;
+}
+
+#contact p {
+    margin-left: 16px;
+}
+
+#contact ul {
+    padding-left: 30px;
+    list-style-position: inside;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--couleur-fond);
+    text-decoration: none;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    transition: color 0.2s ease, letter-spacing 0.2s ease;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 12px;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+
+.menu header {
+    position: sticky;
+    top: 30px;
+    background-color: var(--couleur-fond);
+    padding: 16px 0;
+    z-index: 50;
+    border-bottom: 1px solid var(--couleur-principale);
+    margin-bottom: 24px;
+    margin-top: 10px;
+}
+
+.card-heart {
+    border: 3px solid var(--couleur-principale);
+    background-color: var(--couleur-card);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 5px;
+    margin-top: 34px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(59, 31, 15, 0.15);
+}
+
+nav a:hover {
+    color: var(--couleur-accent);
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 14px 36px;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: var(--police-titre);
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    animation: fadeInUp 1s ease 0.3s forwards;
+    opacity: 0;
+    font-size: 50px;
+}
+
+.btn:hover {
+    background-color: var(--couleur-principale);
+    transform: scale(1.05);
+}
+
+.logo {
+    height: 300px;
+    margin-top: 260px;
+    width: auto;
+    mix-blend-mode: lighten;
+    left: 40px;
+    border: #a0522d 4px solid;
+    border-radius: 20px;
+    transition: height 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    body {
+        padding-top: 120px;
+    }
+
+    #hero {
+        padding: 60px 20px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+
+    .menu-header {
+        top: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.5rem; }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    body {
+        padding-top: 160px;
+    }
+
+    .menu-header {
+        top: 160px;
+    }
+}
